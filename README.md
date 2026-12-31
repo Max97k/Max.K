@@ -9,7 +9,7 @@ English | [繁體中文](README_zh.md)
   <p>
     <a href="https://github.com/Max97k"><img src="https://img.shields.io/badge/GitHub-Max97k-181717?logo=github&logoColor=white" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Focus-Privacy--First%20%26%20Edge%20Systems-blue.svg" alt="Focus" />
-    <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License" />
+    <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red.svg" alt="License: All Rights Reserved" />
   </p>
 </div>
 
@@ -20,7 +20,7 @@ English | [繁體中文](README_zh.md)
 - [About Me](#about-me)
 - [Technical Domain Architecture](#technical-domain-architecture)
 - [Skills & Technology Stack](#skills--technology-stack)
-- [Featured Open-Source Projects](#featured-open-source-projects)
+- [Featured Projects](#featured-projects)
 - [Engineering Philosophy](#engineering-philosophy)
 - [GitHub Analytics](#github-analytics)
 - [License & Disclaimers](#license--disclaimers)
@@ -80,7 +80,7 @@ flowchart LR
 
 ---
 
-## Featured Open-Source Projects
+## Featured Projects
 
 ### 🚗 Embedded & Automotive Systems
 
@@ -145,5 +145,5 @@ flowchart LR
 
 ## License & Disclaimers
 
-- Distributed under the [MIT License](LICENSE).
+- Copyright (c) 2026 Max97k. [All Rights Reserved](LICENSE).
 - All referenced trademarks, logos, and company names are the property of their respective owners.

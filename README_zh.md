@@ -9,7 +9,7 @@
   <p>
     <a href="https://github.com/Max97k"><img src="https://img.shields.io/badge/GitHub-Max97k-181717?logo=github&logoColor=white" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/專注領域-隱私優先%20%7C%20邊緣系統-blue.svg" alt="Focus" />
-    <img src="https://img.shields.io/badge/授權條款-MIT-green.svg" alt="License" />
+    <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red.svg" alt="授權條款：All Rights Reserved" />
   </p>
 </div>
 
@@ -20,7 +20,7 @@
 - [個人簡介](#個人簡介)
 - [專業技術領域架構圖](#專業技術領域架構圖)
 - [核心專業技能與技術矩陣](#核心專業技能與技術矩陣)
-- [精選開源代表專案](#精選開源代表專案)
+- [精選代表專案](#精選代表專案)
 - [工程哲學與理念](#工程哲學與理念)
 - [GitHub 統計數據](#github-統計數據)
 - [授權與免責宣告](#授權與免責宣告)
@@ -80,7 +80,7 @@ flowchart LR
 
 ---
 
-## 精選開源代表專案
+## 精選代表專案
 
 ### 🚗 車用與嵌入式系統
 
@@ -145,5 +145,5 @@ flowchart LR
 
 ## 授權與免責宣告
 
-- 本專案採用 [MIT License](LICENSE) 條款授權。
+- Copyright (c) 2026 Max97k. 保留所有權利 ([All Rights Reserved](LICENSE))。
 - 本文中提及之所有商標、標誌與公司名稱均為其各自擁有者之智慧財產。
